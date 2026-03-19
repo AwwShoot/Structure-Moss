@@ -1,0 +1,13 @@
+{
+  "itemGroup.structuremoss": "Example Mod Tab",
+  "block.structuremoss.example_block": "Example Block",
+  "item.structuremoss.example_item": "Example Item",
+
+  "structuremoss.configuration.title": "Structure Moss Configs",
+  "structuremoss.configuration.section.structuremoss.common.toml": "Structure Moss Configs",
+  "structuremoss.configuration.section.structuremoss.common.toml.title": "Structure Moss Configs",
+  "structuremoss.configuration.items": "Item List",
+  "structuremoss.configuration.logDirtBlock": "Log Dirt Block",
+  "structuremoss.configuration.magicNumberIntroduction": "Magic Number Text",
+  "structuremoss.configuration.magicNumber": "Magic Number"
+}
